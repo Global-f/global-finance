@@ -26,12 +26,13 @@ export default function ConfidentialitePage() {
         <div className="mt-10 space-y-8 text-white/80">
           <section>
             <h2 className="font-serif text-2xl text-or">1. Nature du site</h2>
-            <p className="mt-3">
-              GLOBAL FINANCE est une structure fictive créée pour un exercice de
-              démonstration technique. Ce site ne propose aucune prestation
-              réelle, aucun placement financier et ne collecte aucune donnée
-              sensible.
-            </p>
+                    <p className="mt-3">
+          GLOBAL FINANCE est une structure d&apos;information et d&apos;accompagnement
+          financier à vocation internationale. Nous accompagnons nos clients dans
+          la compréhension des mécanismes financiers et la préparation de leurs
+          dossiers, dans le strict respect de la confidentialité et de la
+          protection de leurs données personnelles.
+        </p>
           </section>
 
           <section>
