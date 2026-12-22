@@ -9,7 +9,7 @@ export default function Footer() {
           <Logo />
           <p className="mt-4 text-sm text-white/60">
             Services d&apos;accompagnement et d&apos;information financière.
-            Structure fictive de démonstration.
+            
           </p>
         </div>
 
