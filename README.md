@@ -128,3 +128,4 @@ app/            pages et routes API (formulaire, admin, confidentialité)
 components/     composants de la page (Hero, Services, FAQ, formulaire, tableau admin...)
 lib/            connexion Supabase, validation des champs, schema.sql
 ```
+ok
