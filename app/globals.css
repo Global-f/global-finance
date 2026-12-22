@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-nuit-950 text-white antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-or ring-offset-2 ring-offset-nuit-950;
+  }
+}
+
+@layer components {
+  .gradient-gold {
+    background: linear-gradient(90deg, #C9A227 0%, #E0C57A 50%, #C9A227 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 2.5s linear infinite;
+  }
+
+  .btn-or {
+    @apply inline-flex items-center justify-center rounded-full bg-or px-6 py-3 font-medium text-nuit-950 transition hover:bg-or-400 hover:shadow-lg hover:shadow-or/30 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-full border border-or/60 px-6 py-3 font-medium text-or transition hover:bg-or/10;
+  }
+
+  .input-base {
+    @apply w-full rounded-lg border border-white/15 bg-nuit-900/60 px-4 py-3 text-white placeholder-white/40 transition focus:border-or focus:outline-none focus:ring-2 focus:ring-or/30;
+  }
+
+  .label-base {
+    @apply mb-1.5 block text-sm font-medium text-white/80;
+  }
+
+  .error-text {
+    @apply mt-1.5 block text-xs text-red-400;
+  }
+}
