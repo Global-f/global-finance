@@ -25,7 +25,7 @@ export default function Presentation() {
           </p>
 
           <p className="mt-6 rounded-lg border border-or/30 bg-or/5 p-4 text-sm text-white/70">
-            ✦ GLOBAL FINANCE — Informations claires et transparentes pour vous accompagner dans vos décisions financières, en Amérique et à l'international.
+            ✦ GLOBAL FINANCE — Informations claires et transparentes pour vous accompagner dans vos décisions financières, en Amérique et à l&apos;international.
           </p>
         </div>
 
